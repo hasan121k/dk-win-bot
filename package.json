@@ -1,0 +1,13 @@
+{
+  "name": "dk-win-bot",
+  "version": "1.0.0",
+  "description": "Auto Telegram Signal Bot for Render",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "firebase": "^10.8.0"
+  }
+}
